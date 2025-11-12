@@ -11,7 +11,7 @@ function Home() {
   const [moviesData, setMovies] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/movies")
+    fetch("https://mymoviz-backend-self-mu.vercel.app/movies")
       .then((res) => res.json())
       .then((data) => {
         const formatedList = data.movies.map((movie) => {
